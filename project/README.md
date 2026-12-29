@@ -24,3 +24,6 @@ For development, run `npm start` in one terminal and `npm run dev --prefix clien
 - Build Command: `npm run build`
 - Start Command: `npm start`
 - Environment variable: `MONGODB_URI`
+
+## Live Demo
+https://expense-tracker-3eg1.onrender.com
