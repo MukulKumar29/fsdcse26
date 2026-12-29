@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", sans-serif; background: #e6ede9; color: #17302a; }
+header { background: #1f4d42; color: #fff; padding: 24px 5%; border-bottom: 8px solid #c99a3b; }
+h1, h2, h3 { font-family: Georgia, serif; margin: 0; }
+header p { margin: 6px 0 0; }
+main { display: grid; grid-template-columns: 300px 1fr; gap: 28px; padding: 28px 5%; align-items: start; }
+form { display: grid; gap: 12px; background: #fff; padding: 20px; border-radius: 6px; }
+label { display: grid; gap: 4px; font-size: 14px; }
+input { width: 100%; padding: 10px; border: 1px solid #9db3aa; border-radius: 4px; font: inherit; }
+button { padding: 9px 16px; border: 0; border-radius: 4px; background: #1f4d42; color: #fff; font: inherit; cursor: pointer; }
+.plain { background: #dbe5e0; color: #17302a; }
+.danger { background: #a23b32; }
+#message { min-height: 1.4em; font-weight: 600; }
+#list { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+article { background: #fffdf5; padding: 16px; border-left: 10px solid #c99a3b; border-radius: 3px 8px 8px 3px; }
+article p { margin: 6px 0 14px; }
+article button { margin-right: 8px; }
+@media (max-width: 700px) { main { grid-template-columns: 1fr; } }
